@@ -3,9 +3,9 @@ name = "daily-news"
 version = "0.1.0"
 requires-python = ">=3.11"
 dependencies = [
-    "fastmcp>=4.2.9",
+    "fastmcp>=4.2.11",
     "jinja2>=3.1.6",
-    "resend>=2.58.0",
+    "resend>=2.61.2",
 ]
 
 [tool.ruff]
